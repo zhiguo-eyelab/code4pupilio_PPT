@@ -11,7 +11,8 @@ input_dir = 'data'
 out_dir = 'output'
 os.makedirs(out_dir, exist_ok=True)
 
-input_file = '744541_picture_task_2026-05-29_10h09.51.970_pupilio.csv'
+# input_file = '744541_picture_task_2026-05-29_10h09.51.970_pupilio.csv'
+input_file = ('sample_400Hz.csv')
 input_path = os.path.join(input_dir, input_file)
 
 # 1. 运行眼动事件检测 (生成 BLK_, FIX_, SAC_)
